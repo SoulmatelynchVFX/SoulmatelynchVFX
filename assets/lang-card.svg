@@ -2,29 +2,29 @@
 <text x="16" y="26" fill="#2F81F7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600">Most Used Languages</text>
 <defs><clipPath id="bar"><rect x="16" y="42" width="540" height="13" rx="6"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="16.000000" y="42" width="370.217939" height="13" fill="#3572A5"/>
-<rect x="386.217939" y="42" width="57.757371" height="13" fill="#3178C6"/>
-<rect x="443.975310" y="42" width="31.019857" height="13" fill="#563D7C"/>
-<rect x="474.995167" y="42" width="30.241033" height="13" fill="#E34C26"/>
-<rect x="505.236200" y="42" width="26.698691" height="13" fill="#F1E05A"/>
-<rect x="531.934891" y="42" width="12.573691" height="13" fill="#012456"/>
-<rect x="544.508582" y="42" width="11.282253" height="13" fill="#8B949E"/>
-<rect x="555.790835" y="42" width="0.209165" height="13" fill="#8B949E"/>
+<rect x="16.000000" y="42" width="370.949634" height="13" fill="#3572A5"/>
+<rect x="386.949634" y="42" width="57.508459" height="13" fill="#3178C6"/>
+<rect x="444.458093" y="42" width="30.886174" height="13" fill="#563D7C"/>
+<rect x="475.344267" y="42" width="30.110706" height="13" fill="#E34C26"/>
+<rect x="505.454973" y="42" width="26.583630" height="13" fill="#F1E05A"/>
+<rect x="532.038602" y="42" width="12.519503" height="13" fill="#012456"/>
+<rect x="544.558105" y="42" width="11.233631" height="13" fill="#8B949E"/>
+<rect x="555.791736" y="42" width="0.208264" height="13" fill="#8B949E"/>
 </g>
 <circle cx="16" cy="72" r="5" fill="#3572A5"/>
-<text x="32" y="76" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">Python 68.56%</text>
+<text x="32" y="76" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">Python 68.69%</text>
 <circle cx="196" cy="72" r="5" fill="#3178C6"/>
-<text x="212" y="76" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">TypeScript 10.70%</text>
+<text x="212" y="76" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">TypeScript 10.65%</text>
 <circle cx="376" cy="72" r="5" fill="#563D7C"/>
-<text x="392" y="76" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">CSS 5.74%</text>
+<text x="392" y="76" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">CSS 5.72%</text>
 <circle cx="16" cy="98" r="5" fill="#E34C26"/>
-<text x="32" y="102" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">HTML 5.60%</text>
+<text x="32" y="102" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">HTML 5.58%</text>
 <circle cx="196" cy="98" r="5" fill="#F1E05A"/>
-<text x="212" y="102" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">JavaScript 4.94%</text>
+<text x="212" y="102" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">JavaScript 4.92%</text>
 <circle cx="376" cy="98" r="5" fill="#012456"/>
-<text x="392" y="102" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">PowerShell 2.33%</text>
+<text x="392" y="102" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">PowerShell 2.32%</text>
 <circle cx="16" cy="124" r="5" fill="#8B949E"/>
-<text x="32" y="128" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">C# 2.09%</text>
+<text x="32" y="128" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">C# 2.08%</text>
 <circle cx="196" cy="124" r="5" fill="#8B949E"/>
 <text x="212" y="128" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">VBScript 0.04%</text>
 </svg>
